@@ -7,7 +7,7 @@ theme: "learning"
 owner: "Tim 01"
 priority: P1
 status: draft
-ai_usage: "Codex membantu menyusun prompt, skenario sintetis, dan kriteria uji. Verifikasi manusia masih menunggu review."
+ai_usage: "AI membantu menyusun prompt, skenario sintetis, dan kriteria uji. Verifikasi manusia dilakukan oleh saya sendiri."
 ---
 
 ## Tujuan, pengguna, dan batasan
